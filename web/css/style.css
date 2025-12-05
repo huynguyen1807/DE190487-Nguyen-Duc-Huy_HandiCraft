@@ -1,0 +1,269 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.container {
+  display: flex;
+}
+
+.sidebar {
+  width: 250px;
+  background: #fff;
+  padding: 15px;
+  border-right: 1px solid #ccc;
+}
+
+.menu-group {
+  margin-bottom: 10px;
+}
+
+.menu-toggle {
+  cursor: pointer;
+  font-size: 16px;
+  color: #333;
+  background: #f2f2f2;
+  padding: 10px;
+  margin: 0;
+  border-radius: 4px;
+}
+
+.menu-list {
+  list-style: none;
+  padding-left: 15px;
+  margin-top: 5px;
+  transition: max-height 0.3s ease;
+}
+
+.menu-list li {
+  padding: 6px 0;
+  color: #555;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.menu-list li a{
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Ẩn danh sách khi có class hidden */
+.menu-list.hidden {
+  display: none;
+}
+
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.dashboard-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 6px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.top-section {
+  display: flex;
+  gap: 20px;
+}
+
+.todo-list {
+  flex: 2;
+}
+
+.performance {
+  flex: 1;
+  text-align: center;
+}
+
+.performance a {
+  color: #007aff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.todo-items {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.item {
+  text-align: center;
+  width: 24%;
+  padding: 10px;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.item.active {
+  background: #e6f0ff;
+  border: 1px solid #007aff;
+}
+
+.count {
+  color: #007aff;
+  font-weight: bold;
+  font-size: 20px;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.analytics .header,
+.ad .header,
+.news .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.analytics-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0;
+  margin-top: 10px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.metric {
+  flex: 1 1 0;
+  min-width: 0;
+  text-align: left;
+  padding: 0 12px;
+  /* Optional: add border except last */
+  border-right: 1px solid #eee;
+}
+.metric:last-child {
+  border-right: none;
+}
+
+.metric p {
+  margin-bottom: 5px;
+  color: #888;
+  font-size: 15px;
+}
+
+.metric strong {
+  font-size: 18px;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.metric span {
+  font-size: 12px;
+  color: #999;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .analytics-grid {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .metric {
+    flex: 1 1 40%;
+    min-width: 140px;
+    padding: 0 6px;
+    border-right: none;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 8px;
+  }
+  .metric:last-child {
+    border-bottom: none;
+  }
+}
+
+.bottom-section {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.ad, .news {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.placeholder {
+  background: #f0f0f0;
+  border: 1px dashed #ccc;
+  padding: 40px;
+  text-align: center;
+  color: #999;
+  min-height: 220px;
+}
+
+.news-content img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.news-content h4 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.news-content p {
+  font-size: 13px;
+  color: #555;
+}
+
+.ad-placeholder {
+  background: #fff7ec;
+  border: 1.5px solid #ffe0b2;
+  border-radius: 8px;
+  color: #a14e1e;
+  box-shadow: 0 2px 8px #ffe0b2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 250px;
+  padding: 18px;
+  margin-top: 55px;
+}
+.ad-title {
+  font-weight: bold;
+  font-size: 17px;
+  margin-bottom: 8px;
+  color: #e26a2c;
+}
+.ad-highlight {
+  margin-bottom: 8px;
+}
+.ad-cart {
+  color: #ff9800;
+  font-weight: 600;
+}
+.ad-desc {
+  font-size: 13px;
+  color: #68412c;
+}
+.ad-star {
+  color: #ffb300;
+  margin-right: 3px;
+}

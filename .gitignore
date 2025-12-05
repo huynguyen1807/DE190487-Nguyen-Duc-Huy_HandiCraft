@@ -1,0 +1,24 @@
+# Build outputs
+build/
+*.war
+*.class
+
+# Libraries (download riêng)
+lib/*.jar
+
+# IDE
+.vscode/
+.idea/
+*.iml
+nbproject/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp files
+temp/
+tmp/

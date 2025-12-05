@@ -1,0 +1,71 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/css.css to edit this template
+*/
+/* 
+    Created on : Jul 13, 2025, 11:06:15 AM
+    Author     : HUNG
+*/
+
+/* editProduct.css */
+
+form .form-label {
+    font-weight: bold;
+    color: #333;
+}
+
+form input[type="text"],
+form input[type="number"],
+form textarea,
+form select {
+    border-radius: 8px;
+    box-shadow: none;
+    transition: border-color 0.2s ease-in-out;
+}
+
+form input[type="text"]:focus,
+form input[type="number"]:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.1rem rgba(13, 110, 253, 0.25);
+}
+
+img.img-thumbnail {
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.border.p-3 {
+    background-color: #f8f9fa;
+}
+
+h4 {
+    color: #0d6efd;
+    margin-top: 30px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.feedback-box {
+    background-color: #fff;
+    border-left: 4px solid #0d6efd;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+.feedback-box strong {
+    color: #0d6efd;
+}
+
+.feedback-box .text-warning {
+    font-size: 16px;
+}
+
+.is-invalid {
+    border-color: #dc3545;
+    background-color: #fff0f0;
+}

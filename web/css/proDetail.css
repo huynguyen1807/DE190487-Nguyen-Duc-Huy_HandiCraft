@@ -1,0 +1,275 @@
+body {
+    background: #f8f1e7;
+}
+.product-detail-container {
+    background: #fff;
+    border-radius: 10px;
+    padding: 40px 30px;
+    margin-top: 40px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+.chat-btn {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    background-color: #007bff;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+    z-index: 1000;
+}
+
+.chat-btn:hover {
+    background-color: #0056b3;
+}
+.main-image {
+    width: 100%;
+    border-radius: 8px;
+    object-fit: cover;
+}
+.thumbnails img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-right: 10px;
+    border: 2px solid #eee;
+    cursor: pointer;
+}
+.product-title {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.product-desc {
+    color: #555;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+.color-options input[type="radio"] {
+    accent-color: #1a2233;
+    margin-right: 4px;
+}
+.color-options label {
+    margin-right: 15px;
+}
+.quantity-price input[type="text"] {
+    width: 40px;
+    text-align: center;
+    margin: 0 5px;
+}
+.add-to-bag {
+    background: #1a2233;
+    color: #fff;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 4px;
+    font-weight: 500;
+    margin-right: 10px;
+}
+.save {
+    border: 2px solid #1a2233;
+    color: #1a2233;
+    background: #fff;
+    padding: 12px 32px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+.shipping-info {
+    margin-top: 20px;
+}
+.shipping-info p {
+    margin-bottom: 5px;
+    font-size: 1rem;
+}
+.reviews-section {
+    background: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    margin-top: 40px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+.rating-summary {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+.rating-summary .display-4 {
+    color: #1a2233;
+    font-weight: 700;
+}
+.progress {
+    height: 8px;
+    background: #eee;
+    border-radius: 4px;
+}
+.review {
+    margin-bottom: 30px;
+}
+.review .avatar {
+    width: 40px;
+    height: 40px;
+    background: #1a2233;
+    color: #fff;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    margin-right: 15px;
+}
+.related-products {
+    background: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    margin-top: 40px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+.related-products .card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.04);
+}
+.related-products .card-img-top {
+    border-radius: 10px 10px 0 0;
+    height: 180px;
+    object-fit: cover;
+}
+.nav-tabs .nav-link.active {
+    border-bottom: 2px solid #1a2233;
+    color: #1a2233;
+}
+.color-swatch {
+    width: 24px;
+    height: 24px;
+    display: inline-block;
+    border-radius: 50%;
+    border: 2px solid #ccc;
+    cursor: pointer;
+}
+
+/* When selected */
+input[type="radio"]:checked + .color-swatch {
+    border: 3px solid black;
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.2);
+}
+.size-label.active {
+    background-color: #1a2233;
+    color: white;
+}
+.color-option.disabled {
+    opacity: 0.5;
+    pointer-events: none;
+}
+.color-radio:disabled + .color-swatch {
+    opacity: 0.5;
+    pointer-events: none;
+}
+.color-radio:checked + .color-swatch {
+    border: 3px solid black;
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.2);
+}
+.hidden-review {
+    display: none;
+}
+/* Clear selection button */
+.clear-selection {
+    color: #666;
+    font-size: 0.8rem;
+    cursor: pointer;
+    text-decoration: underline;
+    margin-left: 10px;
+}
+.clear-selection:hover {
+    color: #333;
+}
+
+/* Make radio buttons more clickable */
+.size-radio + .size-label,
+.color-swatch {
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.size-radio + .size-label:hover {
+    background-color: #f0f0f0;
+}
+.color-swatch:hover {
+    transform: scale(1.1);
+}
+#quantity {
+    width: 50px;
+    text-align: center;
+    display: inline-block;
+}
+.quantity-btn {
+    width: 30px;
+}
+.quantity-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+}
+
+.product-card {
+    width: 100px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease-in-out;
+    text-align: center;
+}
+
+.product-card:hover {
+    transform: scale(1.03);
+}
+
+.product-thumbnail {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+}
+
+.product-info {
+    padding: 8px;
+}
+
+.product-name {
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: #007bff;
+    margin: 4px 0;
+}
+
+.product-summary {
+    font-size: 0.8rem;
+    color: #555;
+}
+
+.star-rating .btn-check:checked + .btn-outline-warning {
+    background-color: #ffc107;
+    color: white;
+}
+.star-rating .star {
+    font-size: 2rem;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.star-rating .star.hovered,
+.star-rating .star.selected {
+    color: #ffc107;
+}

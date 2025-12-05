@@ -1,0 +1,50 @@
+.contact-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+.contact-info {
+    width: 45%;
+}
+
+.contact-info h2 {
+    margin-bottom: 10px;
+}
+
+.contact-info input, .contact-info textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-info button {
+    padding: 10px 20px;
+    background-color: #f7c59f;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact-info .error {
+    color: red;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+.contact-image {
+    width: 50%;
+}
+
+.contact-image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.social-links a {
+    text-decoration: none;
+    margin-right: 10px;
+    color: #333;
+}
